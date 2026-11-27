@@ -1,0 +1,3 @@
+net/http.(*conn).serve;net/http.serverHandler.ServeHTTP;net/http.(*ServeMux).ServeHTTP;net/http.HandlerFunc.ServeHTTP;main.main.func1;net/http.(*response).Write;net/http.(*response).write;bufio.(*Writer).Write 1
+net/http.(*conn).serve;net/http.serverHandler.ServeHTTP;net/http.(*ServeMux).ServeHTTP;net/http.HandlerFunc.ServeHTTP;main.main.func1;net/http.(*response).Write;net/http.(*response).write;net/http.(*conn).hijacked 1
+net/http.(*conn).serve;net/http.serverHandler.ServeHTTP;net/http.(*ServeMux).ServeHTTP;net/http.HandlerFunc.ServeHTTP;main.main.func1;net/http.(*response).Write;net/http.(*response).write;net/http.(*response).WriteHeader;net/http.(*response).disableWriteContinue;sync.(*Mutex).Unlock;internal/sync.(*Mutex).Unlock 1
